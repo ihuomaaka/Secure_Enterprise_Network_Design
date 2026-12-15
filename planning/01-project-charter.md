@@ -44,7 +44,6 @@ To design, implement, and secure an enterprise network infrastructure that suppo
 - Final GitHub repository containing the project files
 
 #### 5. Success Criteria
-The project will be considered successfully complete when:
 - All planned network segments are implemented
 - Devices are configured appropriately
 - Authorised devices communicate successfully
@@ -59,14 +58,12 @@ The project will be considered successfully complete when:
 - The project will not constitute a production-ready network deployment
 - Actual enterprise traffic monitoring and SOC investigation will require separate practical exercises
 
-#### 7. Assumptions and Constraints
-These include:
+#### 7. Assumptions and Limitations
 - The project is performed in an enclosed simulated environment
 - Changes must not disrupt other users
 - Some enterprise features may be unavailable
 
 #### 8. Risks
-Risks include:
 - Incorrect VLAN or trunk configuration
 - Security rules resulting in loss of access
 - Configuration loss
