@@ -24,7 +24,7 @@ This document identifies and analyses the business, functional and non-functiona
 |Guest | Reliable internet access | Wireless internet connectivity | Should |
 
 #### 3. Business Requirements
-| ID | Requirement | Priority |
+| Requirement ID | Requirement | Priority |
 | --- | --- | --- |
 | BR-01 | Employees must have access to authorised shared resources | Must |
 | BR-02 | Sensitive departmental resources must be protected against unauthorised access | Must |
@@ -35,7 +35,7 @@ This document identifies and analyses the business, functional and non-functiona
 | BR-07 | IT administrators must be able to manage network infrastructure securely | Must |
 
 #### 4. Functional Requirements
-| ID | Requirement | Priority |
+| Requirement ID | Requirement | Priority |
 | --- | --- | --- |
 | FR-01 | The network must support a dedicated guest network | Must |
 | FR-02 | Authorised IT administrators must be able to securely access network devices remotely using SSH | Must |
@@ -51,7 +51,7 @@ This document identifies and analyses the business, functional and non-functiona
 | FR-12 | Employee devices must obtain IP configurations automatically through DHCP | Must |
 
 #### 5. Non-Functional Requirements
-| ID | Requirement | Priority |
+| Requirement ID | Requirement | Priority |
 | --- | --- | --- |
 | NFR-01 | Network configurations must be documented for future references | Should |
 | NFR-02 | Network security policies must follow the principle of least privilege | Must |
