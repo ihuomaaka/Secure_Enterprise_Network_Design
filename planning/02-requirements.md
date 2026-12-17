@@ -1,7 +1,7 @@
 ### Requirements Gathering and Analysis
 #### Document Control
 | Section | Description |
-|--- | --- |
+|:--- | :--- |
 | Project | Secure enterprise network design and implementation |
 | Author | Ihuoma Aka |
 | Version | 1.0 |
@@ -15,7 +15,7 @@ This document identifies and analyses the business, functional and non-functiona
 
 #### 2. Stakeholder Analysis
 | Stakeholder | Interest | Need | Priority |
-| --- | --- | --- | --- | 
+| :--- | :--- | :--- | :--- | 
 | Administration | Growth and business continuity | Reliable internet access | Must |
 | Human Resources | Protection of confidential employee data | Reliable connectivity and privacy of HR resources | Must |
 | Finance | Protection of financial records | Secure access to financial resources | Must |
@@ -25,7 +25,7 @@ This document identifies and analyses the business, functional and non-functiona
 
 #### 3. Business Requirements
 | Requirement ID | Requirement | Priority |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | BR-01 | Employees must have access to authorised shared resources | Must |
 | BR-02 | Sensitive departmental resources must be protected against unauthorised access | Must |
 | BR-03 | The network design should accommodate future organisational growth | Should |
@@ -36,13 +36,13 @@ This document identifies and analyses the business, functional and non-functiona
 
 #### 4. Functional Requirements
 | Requirement ID | Requirement | Priority |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | FR-01 | The network must support a dedicated guest network | Must |
 | FR-02 | Authorised IT administrators must be able to securely access network devices remotely using SSH | Must |
 | FR-03 | The network must support a dedicated server network | Must |
 | FR-04 | Switch ports must implement appropriate controls against unauthorised device connections | Must |
 | FR-05 | The network must support DNS service for designated resources | Should |
-| FR-06 | The network must support separate logical network segments for HR, Finance, IT, Sales, Administation, and Guest | Must |
+| FR-06 | The network must support separate logical network segments for HR, Finance, IT, Sales, Administration, and Guest | Must |
 | FR-07 | The network must support a dedicated network management segment | Must |
 | FR-08 | Authorised employees must be able to access designated shared server resources | Must |
 | FR-09 | The network must support inter-VLAN routing where communication is authorised | Must |
@@ -52,7 +52,7 @@ This document identifies and analyses the business, functional and non-functiona
 
 #### 5. Non-Functional Requirements
 | Requirement ID | Requirement | Priority |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | NFR-01 | Network configurations must be documented for future references | Should |
 | NFR-02 | Network security policies must follow the principle of least privilege | Must |
 | NFR-03 | The network design should avoid unnecessary complexity while meeting organisational requirements | Should |
@@ -62,7 +62,7 @@ This document identifies and analyses the business, functional and non-functiona
 
 #### 6. Technical Requirements
 | Area | Proposed Approach |
-| --- | --- |
+| :--- | :--- |
 | IPv4 addressing | IP addressing using VLSM |
 | Dynamic addressing | DHCP |
 | Name resolution | DNS |
@@ -76,7 +76,7 @@ This document identifies and analyses the business, functional and non-functiona
 
 #### 7. Intended Network Segmentation
 | VLAN ID | Network Segment | Purpose |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | 10 | Administration | Management employee devices |
 | 20 | Human Resources | HR employee devices |
 | 30 | Finance | Finance employee devices |
@@ -114,7 +114,7 @@ This document identifies and analyses the business, functional and non-functiona
 
 #### 11. Traceability Matrix
 | Requirement ID | Proposed Implementation | Verification Method |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | FR-01 | Guest VLAN and wireless connectivity configuration | Wireless association and VLAN verification |
 | FR-02 | SSH configuration | Remote SSH login test |
 | FR-03 | Server VLAN | Server connectivity test |
