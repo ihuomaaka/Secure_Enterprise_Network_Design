@@ -1,4 +1,4 @@
-### Project Title: Secure Enterprise Network Design and Implementation Project
+### Project Title: Secure Enterprise Network Design and Implementation
 
 #### 1. Project Information
 To design, implement, and secure an enterprise network infrastructure that supports the required users, devices, departmental connectivity, resource sharing, network segmentation, and future expansion.
